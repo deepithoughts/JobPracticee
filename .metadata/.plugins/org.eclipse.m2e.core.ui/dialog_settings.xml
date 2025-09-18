@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="wizardPage">
+		<list key="groupId">
+			<item value="JobPractice"/>
+			<item value="GoRestProject"/>
+			<item value="GoRestAPIProject"/>
+			<item value="MyProject"/>
+			<item value="DemoProject"/>
+			<item value="Automation"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="AutomationExercise"/>
+			<item value="GoRest"/>
+			<item value="GoRestAPI"/>
+			<item value="RestAPI"/>
+			<item value="DemoProject"/>
+			<item value="Automation"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\nages\eclipse-workspace\JobPractice"/>
+			<item value="C:\Users\nages\eclipse-workspace\CucumberBDDProject\src\test\java\resources\TestDataBuild.java"/>
+			<item value="C:\Users\nages\eclipse-workspace\Demo"/>
+			<item value="C:\Users\nages\eclipse-workspace\APIFramework"/>
+			<item value="C:\Users\nages\eclipse-workspace\API_CucumberTesting\src\main\java"/>
+			<item value="C:\Users\nages\eclipse-workspace\API_CucumberTesting"/>
+			<item value="C:\Users\nages\eclipse-workspace\Automation"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="TestingAPI"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="JobPracticee"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.wizards.CustomArchetypeDialog">
+	</section>
+</section>

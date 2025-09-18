@@ -1,0 +1,12 @@
+package resources;
+
+import pojo.AddPlace;
+
+public class TestDataBuild {
+	
+	public void addPlacePayLoad()
+	{
+		AddPlace p =new AddPlace();
+	}
+
+}

@@ -1,0 +1,25 @@
+io.cucumber.junit.UndefinedStepException: The step 'Get all Employee Details' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("Get all Employee Details")
+public void get_all_employee_details() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user calls {string} with GET HTTP Request")
+public void user_calls_with_get_http_request(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("the API call got success with status code {int}")
+public void the_api_call_got_success_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} in Reponse body is {string}")
+public void in_reponse_body_is(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+

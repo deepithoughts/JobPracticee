@@ -1,0 +1,20 @@
+package cucumber.Options;
+
+
+import org.junit.runner.RunWith;
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+
+@RunWith(Cucumber.class)
+@io.cucumber.junit.platform.engine.Cucumber(
+    features = "src/test/resources/features", // Path to your feature files
+    glue = "stepDefinitions", // Package where your step definitions are located
+    plugin = {"pretty", "html:target/cucumber-reports"} // Reporting options
+)
+public class TestRunner {
+    // This class remains empty, its purpose is defined by annotations
+}
+	
+	
+
+}

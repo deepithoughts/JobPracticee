@@ -1,0 +1,40 @@
+package stepDefinition;
+import io.restassured.RestAssured;
+import static io.restassured.RestAssured.*;
+
+import io.cucumber.java.en.Given;
+import io.cucumber.java.en.When;
+
+public class GetProduct {
+
+		@Given("Enter the product list api link")
+		public void enter_the_product_list_api_link() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@When("the user hits the GET Http request")
+		public void the_user_hits_the_get_http_request() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@Then("API call got success get all products list")
+		public void api_call_got_success_get_all_products_list() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@Then("check the status code is {int}")
+		public void check_the_status_code_is(Integer int1) {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+
+
+		
+		
+	}
+
+

@@ -1,0 +1,7 @@
+Feature: Get all products List
+
+Scenario: Verify if all products list are listed
+	Given Enter the product list api link 
+	When the user hits the GET Http request
+	Then API call got success get all products list
+	And check the status code is 200

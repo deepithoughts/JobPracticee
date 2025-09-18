@@ -1,0 +1,9 @@
+Feature: Get all products List
+
+Scenario: Verify if all products list are listed
+	Given Add get Product List
+	When the user hits the GET Http request
+	Then API call got success with status code 200
+	And "status" in response body is "ok"
+	
+	

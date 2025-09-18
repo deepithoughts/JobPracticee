@@ -1,0 +1,39 @@
+package ExceptionHandling;
+
+public class ThrowKeyword {
+	
+	//Throw keyword is used to write our own exceptions and returns the exception
+	//Mainly developers use to write these codes
+	void checksum(int num)
+	{
+		if(num<1)
+		{
+			throw new ArithmeticException("Number is negitive, cannot calculate squre.");
+		}
+		else
+		{
+			System.out.println(num*num);
+		}
+	}
+	
+	
+	
+	
+	public static void main(String[] args) {
+		
+		ThrowKeyword tk=new ThrowKeyword();
+		try
+		{
+		tk.checksum(-1);
+		}
+		catch(ArithmeticException e)
+		{
+			System.out.println("data is not valid.");
+		}
+		
+		
+		
+		
+	}
+
+}

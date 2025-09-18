@@ -1,0 +1,11 @@
+package cucumber.Options;
+
+import io.cucumber.junit.CucumberOptions;
+
+@RunWtih(Cucucmber.class)
+@CucumberOptions(features="src/test/java/featrues", glue= {"stepDefinition"})
+public class TestRunner {}
+
+
+
+

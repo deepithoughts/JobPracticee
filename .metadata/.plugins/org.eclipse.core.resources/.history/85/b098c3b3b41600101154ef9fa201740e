@@ -1,0 +1,10 @@
+package resources;
+
+public class TestDataBuild {
+	
+	public void addPlacePayLoad()
+	{
+		AddPlace p =new AddPlace();
+	}
+
+}
